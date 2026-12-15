@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesan Galeri Sasirangan Kambang 2510020151</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">Sasirangan<span>Kambang</span></a>
+        <!-- Pertemuan 4: tombol hamburger -->
+        <button class="hamburger" id="hamburger">&#9776;</button>
+        <nav>
+            <!-- Pertemuan 4: tambah id="menu" -->
+            <ul class="menu" id="menu">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="produk.html">Produk</a></li>
+                <li><a href="pesan.html" class="aktif">Pesan</a></li>
+                <li><a href="tentang.html">Tentang</a></li>
+                <li><a href="kontak.html">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="kontainer">
+        <section id="pesan">
+            <h2 class="judul-bagian">Formulir Pemesanan</h2>
+            <!-- Pertemuan 4: tambah id="formPesan" -->
+            <form class="form-pesan" id="formPesan" action="pesan.html" method="get">
+                <fieldset>
+                    <legend>Data Pemesan</legend>
+                    <p>
+                        <label for="nama">Nama Lengkap:</label><br>
+                        <input type="text" id="nama" name="nama" required>
+                    </p>
+                    <p>
+                        <label for="email">Email (wajib diisi):</label><br>
+                        <input type="email" id="email" name="email" required>
+                    </p>
+                    <p>
+                        <label for="wa">No. WhatsApp:</label><br>
+                        <input type="tel" id="wa" name="wa" required>
+                    </p>
+                    <p>
+                        <label for="alamat">Alamat Pengiriman:</label><br>
+                        <textarea id="alamat" name="alamat" rows="3" required></textarea>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Detail Pesanan</legend>
+                    <p>
+                        <!-- Pertemuan 4: id diganti "kue", value option = harga angka tanpa titik -->
+                        <label for="kue">Pilih Produk:</label><br>
+                        <select id="kue" name="produk">
+                            <option value="165000">Kain Sasirangan - Rp165.000</option>
+                            <option value="185000">Kemeja Sasirangan - Rp185.000</option>
+                            <option value="75000">Selendang - Rp75.000</option>
+                            <option value="20000">Masker Kain - Rp20.000</option>
+                            <option value="225000">Sepatu Sasirangan - Rp225.000</option>
+                            <option value="85000">Lawung Sasirangan - Rp85.000</option>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="jumlah">Jumlah:</label><br>
+                        <input type="number" id="jumlah" name="jumlah" min="1" value="1" required>
+                    </p>
+                    <p>
+                        <label for="catatan">Catatan Motif / Warna:</label><br>
+                        <input type="text" id="catatan" name="catatan">
+                    </p>
+                    <p>
+                        <label for="tanggal">Tanggal Antar:</label><br>
+                        <input type="date" id="tanggal" name="tanggal">
+                    </p>
+                    <p>Metode Pembayaran:</p>
+                    <p>
+                        <label><input type="radio" name="bayar" value="cod" checked> Bayar di tempat (COD)</label><br>
+                        <label><input type="radio" name="bayar" value="transfer"> Transfer bank</label><br>
+                        <label><input type="checkbox" name="kartu" value="ya"> Tambah kartu ucapan (gratis)</label>
+                    </p>
+                </fieldset>
+
+                <!-- Latihan 4.2: rincian subtotal, ongkir, dan total bayar -->
+                <p class="rincian">Subtotal: <span id="subtotal">Rp165.000</span></p>
+                <p class="rincian">Ongkir: <span id="ongkir">Rp0</span></p>
+                <p class="total">Total Bayar: <span id="total">Rp165.000</span></p>
+                <p id="pesanError" class="error"></p>
+
+                <p>
+                    <button type="submit">Kirim Pesanan</button>
+                    <button type="reset">Ulangi</button>
+                </p>
+            </form>
+
+            <!-- Pertemuan 4: ringkasan pesanan -->
+            <div id="ringkasan" class="ringkasan"></div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Jl. Sungai Jingah, Kampung Sasirangan Banjarmasin &middot; WhatsApp: 0896-9195-2816</p>
+        <p>&copy; 2026 Galeri Sasirangan Kambang &middot; Moch Rafi Syahputra (2510020151)</p>
+    </footer>
+
+    <!-- Pertemuan 4: JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
