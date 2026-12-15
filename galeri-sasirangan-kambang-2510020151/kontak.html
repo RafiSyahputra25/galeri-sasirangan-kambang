@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak Galeri Sasirangan Kambang 2510020151</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">Sasirangan<span>Kambang</span></a>
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="produk.html">Produk</a></li>
+                <li><a href="pesan.html">Pesan</a></li>
+                <li><a href="tentang.html">Tentang</a></li>
+                <li><a href="kontak.html" class="aktif">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="kontainer">
+        <section>
+            <h2 class="judul-bagian">Lokasi Cabang</h2>
+            <table class="tabel-produk">
+                <caption>Daftar Lokasi Cabang Galeri Sasirangan Kambang (Desember 2026)</caption>
+                <thead>
+                    <tr>
+                        <th>Wilayah</th>
+                        <th>Nama Cabang</th>
+                        <th>Alamat</th>
+                        <th>Jam Buka</th>
+                        <th>Telepon</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td rowspan="2"><strong>Banjarmasin</strong></td>
+                        <td>Cabang Pusat Sungai Jingah</td>
+                        <td>Jl. Sungai Jingah, Kampung Sasirangan No. 12, Banjarmasin</td>
+                        <td>Senin - Sabtu: 08.00 - 17.00 WITA</td>
+                        <td>0896-9195-2816</td>
+                    </tr>
+                    <tr>
+                        <td>Galeri Sasirangan Banjarmasin</td>
+                        <td>Jl. Kampung Sasirangan No. 12, Banjarmasin</td>
+                        <td>Senin - Jumat: 09.00 - 16.30 WITA</td>
+                        <td>0812-3456-7890</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Banjarbaru</strong></td>
+                        <td>Sasirangan Banjarbaru</td>
+                        <td>Jl. Ahmad Yani Km. 35, Banjarbaru</td>
+                        <td>Selasa - Minggu: 09.00 - 18.00 WITA</td>
+                        <td>0852-4800-1122</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="5"><em>* Hari Minggu pada cabang tertentu mengikuti jadwal janji temu / libur
+                                operasional.</em></td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <section>
+            <h2 class="judul-bagian">Kritik dan Saran</h2>
+            <form class="form-pesan" action="kontak.html" method="post">
+                <fieldset>
+                    <legend>Formulir Kritik dan Saran</legend>
+
+                    <p>
+                        <label for="nama_pengirim">Nama Lengkap:</label><br>
+                        <input type="text" id="nama_pengirim" name="nama_pengirim" required>
+                    </p>
+
+                    <p>
+                        <label for="email_pengirim">Email:</label><br>
+                        <input type="email" id="email_pengirim" name="email_pengirim" required>
+                    </p>
+
+                    <p>
+                        <label for="kategori_pesan">Kategori:</label><br>
+                        <select id="kategori_pesan" name="kategori_pesan" required>
+                            <option value="">-- Pilih Kategori --</option>
+                            <option value="Kualitas Produk">Kualitas Produk</option>
+                            <option value="Pelayanan">Pelayanan</option>
+                            <option value="Pengiriman">Pengiriman</option>
+                            <option value="Motif &amp; Pesanan Khusus">Motif &amp; Pesanan Khusus</option>
+                        </select>
+                    </p>
+
+                    <fieldset>
+                        <legend>Penilaian (1 - 5):</legend>
+                        <input type="radio" id="nilai_1" name="penilaian" value="1" required>
+                        <label for="nilai_1">1</label>
+
+                        <input type="radio" id="nilai_2" name="penilaian" value="2">
+                        <label for="nilai_2">2</label>
+
+                        <input type="radio" id="nilai_3" name="penilaian" value="3">
+                        <label for="nilai_3">3</label>
+
+                        <input type="radio" id="nilai_4" name="penilaian" value="4">
+                        <label for="nilai_4">4</label>
+
+                        <input type="radio" id="nilai_5" name="penilaian" value="5">
+                        <label for="nilai_5">5</label>
+                    </fieldset>
+
+                    <p>
+                        <label for="isi_saran">Kritik dan Saran:</label><br>
+                        <textarea id="isi_saran" name="isi_saran" rows="4" required></textarea>
+                    </p>
+
+                    <p>
+                        <input type="checkbox" id="setuju_dihubungi" name="setuju_dihubungi" value="ya" required>
+                        <label for="setuju_dihubungi">Saya bersedia dihubungi kembali terkait kritik dan saran
+                            ini.</label>
+                    </p>
+
+                    <button type="submit">Kirim Masukan</button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>
+            Jl. Sungai Jingah, Kampung Sasirangan No. 12, Banjarmasin &middot; Hubungi kami via WhatsApp:
+            <a href="https://wa.me/6289691952816" target="_blank" rel="noopener noreferrer">+62 896-9195-2816</a>
+        </p>
+        <p>&copy; 2026 Galeri Sasirangan Kambang &middot; Moch Rafi Syahputra (2510020151)</p>
+    </footer>
+</body>
+
+</html>

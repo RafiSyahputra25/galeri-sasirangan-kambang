@@ -1,0 +1,456 @@
+/* ===== 1. Reset & variabel warna ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --utama: #6a1b9a;
+    /* ungu (warna tema varian NIM) */
+    --aksen: #ffca28;
+    /* kuning emas */
+    --latar: #f3e5f5;
+    /* ungu muda */
+    --teks: #311b3d;
+    /* ungu sangat tua */
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: var(--latar);
+    color: var(--teks);
+    line-height: 1.6;
+}
+
+/* ===== 2. Navbar (Flexbox) ===== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 8%;
+    background-color: var(--utama);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--aksen);
+}
+
+.menu {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+
+.menu a:hover,
+.menu a.aktif {
+    background-color: var(--aksen);
+    color: var(--teks);
+}
+
+/* ===== 3. Hero ===== */
+.hero {
+    text-align: center;
+    padding: 80px 8%;
+    background: linear-gradient(rgba(0, 0, 0, .35), rgba(0, 0, 0, .35)),
+        url("../img/banner-sasirangan2.jpg") center / cover;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.tombol {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 28px;
+    background-color: var(--aksen);
+    color: var(--teks);
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 30px;
+}
+
+.tombol:hover {
+    background-color: white;
+}
+
+/* ===== 4. Kontainer & judul ===== */
+.kontainer {
+    padding: 40px 8%;
+}
+
+.judul-bagian {
+    text-align: center;
+    margin: 24px 0;
+    color: var(--utama);
+}
+
+/* ===== 5. Kartu produk (Flexbox + box model) ===== */
+.daftar-kartu {
+    display: flex;
+    flex-wrap: wrap;
+    /* Latihan 3.2: kartu turun baris bila tidak muat */
+    gap: 24px;
+    justify-content: center;
+}
+
+.kartu {
+    width: 280px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .1);
+    text-align: center;
+    transition: transform .2s;
+    margin: 0 auto 30px;
+}
+
+.kartu:hover {
+    transform: translateY(-6px);
+}
+
+.kartu img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.harga {
+    font-weight: bold;
+    color: var(--utama);
+    font-size: 20px;
+}
+
+/* Latihan 3.4: butir "Mengapa Memilih Kami?" */
+.keunggulan {
+    max-width: 600px;
+    margin: 0 auto;
+    list-style: none;
+}
+
+.keunggulan>li {
+    background-color: white;
+    border-left: 4px solid var(--aksen);
+    padding: 8px;
+    margin-bottom: 8px;
+}
+
+.keunggulan li ul {
+    list-style: disc;
+    padding-left: 20px;
+    margin-top: 8px;
+}
+
+/* Daftar biasa (Jam Operasional, Cara Memesan) */
+.info {
+    max-width: 600px;
+    margin: 0 auto;
+    padding-left: 20px;
+}
+
+/* Paragraf Tentang Kami di Beranda */
+.tentang {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* ===== 6. Tabel produk ===== */
+.tabel-produk {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.tabel-produk caption {
+    padding: 8px;
+    font-style: italic;
+}
+
+.tabel-produk th {
+    background-color: var(--utama);
+    color: white;
+    padding: 12px;
+}
+
+.tabel-produk td {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    text-align: center;
+}
+
+.tabel-produk tbody tr:nth-child(even) {
+    background-color: #f3e5f5;
+}
+
+/* ===== 7. Formulir ===== */
+.form-pesan {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 24px;
+    border-radius: 12px;
+}
+
+.form-pesan fieldset {
+    border: 1px solid #ce93d8;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+.form-pesan input[type="text"],
+.form-pesan input[type="email"],
+.form-pesan input[type="tel"],
+.form-pesan input[type="number"],
+.form-pesan input[type="date"],
+.form-pesan select,
+.form-pesan textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: inherit;
+}
+
+/* Tugas 3: gaya saat input aktif */
+.form-pesan input:focus,
+.form-pesan select:focus,
+.form-pesan textarea:focus {
+    outline: none;
+    border-color: var(--utama);
+    box-shadow: 0 0 0 3px rgba(106, 27, 154, .2);
+}
+
+.form-pesan button {
+    padding: 10px 24px;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--utama);
+    color: white;
+    cursor: pointer;
+}
+
+.form-pesan button:hover {
+    opacity: .85;
+}
+
+/* ===== 7b. Kartu tim (untuk tentang.html, Tugas 3) ===== */
+.kartu-tim {
+    width: 220px;
+    background-color: white;
+    border-top: 4px solid var(--utama);
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .1);
+    text-align: center;
+}
+
+.kartu-tim img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* ===== 8. Footer ===== */
+.footer {
+    text-align: center;
+    padding: 24px;
+    background-color: var(--teks);
+    color: white;
+    margin-top: 40px;
+}
+
+.footer a {
+    color: var(--aksen);
+}
+
+/* ===== 9. Pertemuan 4: Grid untuk kartu ===== */
+.daftar-kartu {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.kartu {
+    width: auto;
+}
+
+/* ===== 10. Tambahan untuk JavaScript ===== */
+.hamburger {
+    display: none;
+    font-size: 28px;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.total {
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--utama);
+}
+
+.error {
+    color: #c62828;
+}
+
+.ringkasan {
+    display: none;
+    max-width: 600px;
+    margin: 24px auto 0;
+    padding: 20px;
+    background-color: #e8f5e9;
+    border-left: 6px solid #43a047;
+    border-radius: 8px;
+}
+
+/* ===== 11. Responsive: tablet (<= 900px) ===== */
+@media (max-width: 900px) {
+    .daftar-kartu {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+
+/* ===== 12. Responsive: ponsel (<= 600px) ===== */
+@media (max-width: 600px) {
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    .menu {
+        display: none;
+        /* disembunyikan, dibuka lewat JS */
+        flex-direction: column;
+        gap: 8px;
+        margin-top: 12px;
+    }
+
+    .menu.tampil {
+        display: flex;
+    }
+
+    .daftar-kartu {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 48px 6%;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    .tabel-produk th:nth-child(4),
+    .tabel-produk td:nth-child(4) {
+        display: none;
+        /* kolom Keterangan disembunyikan */
+    }
+}
+
+/* ===== Latihan 4.1: layar lebar (>= 1200px) ===== */
+@media (min-width: 1200px) {
+    .daftar-kartu {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* ===== Latihan 4.4: tombol ke atas ===== */
+.ke-atas {
+    display: none;
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 30px;
+    background-color: var(--utama);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .25);
+    z-index: 100;
+}
+
+.ke-atas:hover {
+    background-color: var(--aksen);
+    color: var(--teks);
+}
+
+/* ===== Perkecil kartu & rata tengah (taruh paling bawah) ===== */
+.daftar-kartu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    /* baris terakhir otomatis di tengah */
+    gap: 24px;
+    max-width: 1000px;
+    /* batas lebar area kartu = kartu jadi lebih kecil */
+    margin: 0 auto;
+}
+
+.kartu {
+    width: calc((100% - 2 * 24px) / 3);
+    /* default: 3 kolom */
+    margin: 0;
+    padding: 16px;
+}
+
+.kartu h3 {
+    font-size: 18px;
+}
+
+.kartu .harga {
+    font-size: 18px;
+}
+
+/* Latihan 4.1: layar lebar = 4 kolom */
+@media (min-width: 1200px) {
+    .kartu {
+        width: calc((100% - 3 * 24px) / 4);
+    }
+}
+
+/* Tablet = 2 kolom */
+@media (max-width: 900px) {
+    .kartu {
+        width: calc((100% - 24px) / 2);
+    }
+}
+
+/* Ponsel = 1 kolom */
+@media (max-width: 600px) {
+    .kartu {
+        width: 100%;
+        max-width: 300px;
+    }
+}
